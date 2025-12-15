@@ -1,0 +1,39 @@
+!DOCTYPE html
+html lang=zh-CN
+head
+    meta charset=UTF-8
+    title手势控制 3D 产品展示空间title
+    link rel=stylesheet href=style.css 
+head
+body
+    video id=webcam autoplay playsinlinevideo
+
+    div id=ui-panel
+        h3🚗 3D 虚拟展厅h3
+        p状态 span id=status-text正在初始化...spanp
+
+        div class=interaction-key
+            h4交互指令h4
+            - 手掌平移：漫游移动相机位置。br
+            - 双手张开：触发产品爆炸视图 (Exploded View)。
+        div
+
+        div class=interaction-key
+            h4颜色定制h4
+            div id=color-select-hotspot
+                div class=color-swatch style=background-color #e74c3c; data-color=0xe74c3cdiv
+                div class=color-swatch style=background-color #3498db; data-color=0x3498dbdiv
+                div class=color-swatch style=background-color #2ecc71; data-color=0x2ecc71div
+            div
+            p（将手指指向颜色圆点进行切换）p
+        div
+    div
+
+    script src=httpscdnjs.cloudflare.comajaxlibsthree.js0.160.0three.min.jsscript
+    script src=httpscdn.jsdelivr.netnpm@mediapipehands@0.4.1675469240hands.js crossorigin=anonymousscript
+    script src=httpscdn.jsdelivr.netnpm@mediapipecamera_utils@0.3.1675469240camera_utils.js crossorigin=anonymousscript
+    script src=httpscdn.jsdelivr.netnpm@tweenjstween.js@18.6.4disttween.umd.jsscript
+
+    script src=script.jsscript
+body
+html
